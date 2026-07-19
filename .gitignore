@@ -1,0 +1,15 @@
+# 운영관리 엑셀 원본 (개인/업무 데이터 — 올리지 않음)
+*.xlsx
+*.xls
+*.xlsm
+
+# 스크립트가 만드는 임시/컨텍스트 파일
+esg_context.json
+esg_read_*
+*.tmp
+
+# OS / 편집기
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
